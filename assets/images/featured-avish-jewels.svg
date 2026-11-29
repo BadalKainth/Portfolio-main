@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#F8F3EF"/>
+  <rect x="24" y="22" width="552" height="356" rx="16" fill="#FFFEFC"/>
+  <text x="52" y="59" fill="#22201F" font-family="Georgia,serif" font-size="20" letter-spacing="2" font-weight="700">AVISH</text><text x="53" y="74" fill="#9C7654" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">FINE JEWELS</text>
+  <text x="354" y="58" fill="#5E5752" font-family="Arial,sans-serif" font-size="10">COLLECTIONS</text><text x="444" y="58" fill="#5E5752" font-family="Arial,sans-serif" font-size="10">ABOUT</text><circle cx="544" cy="54" r="10" fill="#F4EEE9"/><path d="M540 52h8l-1 8h-6Z" stroke="#71665D" stroke-width="1.3"/>
+  <path d="M24 90h552" stroke="#ECE5DE"/>
+  <rect x="44" y="111" width="252" height="239" rx="8" fill="#F2E9E0"/>
+  <circle cx="170" cy="221" r="87" fill="#E8D9CC"/>
+  <path d="M100 194c9 88 126 110 140 0" stroke="#B98A50" stroke-width="7" stroke-linecap="round"/>
+  <path d="M113 203c13 74 102 89 115 0" stroke="#D8B66C" stroke-width="3" stroke-linecap="round"/>
+  <path d="M164 282c-8 12-9 22 5 31 15-9 14-19 5-31l-5-8Z" fill="#D5B46D" stroke="#A47A3D" stroke-width="2"/><circle cx="169" cy="300" r="5" fill="#F3D98F"/>
+  <text x="331" y="142" fill="#A47A55" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">NEW COLLECTION</text>
+  <text x="331" y="180" fill="#282421" font-family="Georgia,serif" font-size="27">Everyday</text><text x="331" y="212" fill="#282421" font-family="Georgia,serif" font-size="27">heirlooms</text>
+  <text x="331" y="245" fill="#786D65" font-family="Arial,sans-serif" font-size="11">Discover pieces made to keep,</text><text x="331" y="261" fill="#786D65" font-family="Arial,sans-serif" font-size="11">gift, and pass on.</text>
+  <rect x="331" y="282" width="142" height="35" rx="3" fill="#282421"/><text x="351" y="304" fill="#FFF" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">SHOP COLLECTION</text>
+</svg>

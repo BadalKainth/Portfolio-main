@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#F3F5F8"/>
+  <rect x="24" y="24" width="552" height="352" rx="16" fill="#FFFFFF"/>
+  <path d="M40 24h520a16 16 0 0 1 16 16v42H24V40a16 16 0 0 1 16-16Z" fill="#172A46"/>
+  <circle cx="49" cy="53" r="5" fill="#F3A64A"/><circle cx="67" cy="53" r="5" fill="#54B899"/>
+  <text x="88" y="59" fill="#FFF" font-family="Arial,sans-serif" font-size="18" font-weight="700">DARPAN</text>
+  <text x="475" y="58" fill="#C9D4E2" font-family="Arial,sans-serif" font-size="11">QUALITY OVERVIEW</text>
+  <rect x="24" y="82" width="116" height="294" fill="#F5F7FA"/>
+  <rect x="42" y="108" width="78" height="9" rx="4" fill="#315078"/><rect x="42" y="137" width="64" height="7" rx="3" fill="#B8C4D1"/><rect x="42" y="160" width="72" height="7" rx="3" fill="#B8C4D1"/><rect x="42" y="183" width="58" height="7" rx="3" fill="#B8C4D1"/>
+  <text x="164" y="117" fill="#1C2B3D" font-family="Arial,sans-serif" font-size="19" font-weight="700">Plant quality dashboard</text>
+  <rect x="164" y="136" width="116" height="60" rx="9" fill="#F3F7FB"/><rect x="294" y="136" width="116" height="60" rx="9" fill="#F3F7FB"/><rect x="424" y="136" width="128" height="60" rx="9" fill="#F3F7FB"/>
+  <text x="178" y="158" fill="#718096" font-family="Arial,sans-serif" font-size="10">INSPECTIONS</text><text x="178" y="183" fill="#172A46" font-family="Arial,sans-serif" font-size="23" font-weight="700">1,248</text>
+  <text x="308" y="158" fill="#718096" font-family="Arial,sans-serif" font-size="10">PASS RATE</text><text x="308" y="183" fill="#248B70" font-family="Arial,sans-serif" font-size="23" font-weight="700">98.4%</text>
+  <text x="438" y="158" fill="#718096" font-family="Arial,sans-serif" font-size="10">OPEN ACTIONS</text><text x="438" y="183" fill="#D78A2E" font-family="Arial,sans-serif" font-size="23" font-weight="700">24</text>
+  <rect x="164" y="212" width="388" height="140" rx="10" fill="#FBFCFD" stroke="#E7ECF1"/>
+  <text x="182" y="237" fill="#334155" font-family="Arial,sans-serif" font-size="12" font-weight="700">Quality trend</text>
+  <path d="M184 316h348M184 286h348M184 256h348" stroke="#EDF1F5"/>
+  <path d="m190 306 52-20 52 8 52-35 52 10 52-26 70 14" stroke="#40A98B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="294" cy="294" r="4" fill="#40A98B"/><circle cx="398" cy="269" r="4" fill="#40A98B"/><circle cx="502" cy="243" r="4" fill="#40A98B"/>
+</svg>
